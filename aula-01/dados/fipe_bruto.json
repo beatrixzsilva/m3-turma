@@ -1,0 +1,408 @@
+{
+  "coletado_em": "29/12/2026",
+  "coletado_em_iso": "2026-12-29T11:33:27",
+  "fonte": "https://fipe.parallelum.com.br/api/v2",
+  "observacao": "Respostas da API FIPE (serviço independente que replica a tabela FIPE), do jeito que vieram.",
+  "veiculos": [
+    {
+      "apelido": "Fiat Mobi 2022",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "21",
+        "modelo_codigo": "7538",
+        "ano_codigo": "2022-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 47.748,00",
+        "brand": "Fiat",
+        "model": "MOBI EASY 1.0 Fire Flex 5p.",
+        "modelYear": 2022,
+        "fuel": "Flex",
+        "codeFipe": "001463-0",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Fiat Strada 2023",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "21",
+        "modelo_codigo": "9109",
+        "ano_codigo": "2023-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 71.583,00",
+        "brand": "Fiat",
+        "model": "Strada Endurance 1.4 Flex 8V CS Plus",
+        "modelYear": 2023,
+        "fuel": "Flex",
+        "codeFipe": "001526-1",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Fiat Uno 2012",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "21",
+        "modelo_codigo": "644",
+        "ano_codigo": "2012-1"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 21.805,00",
+        "brand": "Fiat",
+        "model": "Uno Mille 1.0 Fire/ F.Flex/ ECONOMY 2p",
+        "modelYear": 2012,
+        "fuel": "Gasolina",
+        "codeFipe": "001161-4",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "VW Gol 2018",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "59",
+        "modelo_codigo": "6792",
+        "ano_codigo": "2018-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 47.671,00",
+        "brand": "VW - VolksWagen",
+        "model": "Gol Comfort. I MOTION 1.6 T. Flex 8V 5p",
+        "modelYear": 2018,
+        "fuel": "Flex",
+        "codeFipe": "005394-5",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "VW Fusca 1996",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "59",
+        "modelo_codigo": "2380",
+        "ano_codigo": "1996-1"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 52.200,00",
+        "brand": "VW - VolksWagen",
+        "model": "Fusca",
+        "modelYear": 1996,
+        "fuel": "Gasolina",
+        "codeFipe": "005027-0",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Chevrolet Onix 2023",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "23",
+        "modelo_codigo": "8988",
+        "ano_codigo": "2023-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 64.138,00",
+        "brand": "GM - Chevrolet",
+        "model": "ONIX HATCH 1.0 12V Flex 5p Mec.",
+        "modelYear": 2023,
+        "fuel": "Flex",
+        "codeFipe": "004519-5",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Chevrolet Celta 2010",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "23",
+        "modelo_codigo": "995",
+        "ano_codigo": "2010-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 20.868,00",
+        "brand": "GM - Chevrolet",
+        "model": "Celta Life/ LS 1.0 MPFI 8V FlexPower 3p",
+        "modelYear": 2010,
+        "fuel": "Flex",
+        "codeFipe": "004318-4",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Hyundai HB20 2021",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "26",
+        "modelo_codigo": "8849",
+        "ano_codigo": "2021-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 75.826,00",
+        "brand": "Hyundai",
+        "model": "HB20 Diamond 1.0 TB Flex 12V Aut.",
+        "modelYear": 2021,
+        "fuel": "Flex",
+        "codeFipe": "015171-8",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Renault Kwid 2022",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "48",
+        "modelo_codigo": "8021",
+        "ano_codigo": "2022-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 46.332,00",
+        "brand": "Renault",
+        "model": "KWID Intense 1.0 Flex 12V 5p Mec.",
+        "modelYear": 2022,
+        "fuel": "Flex",
+        "codeFipe": "025267-0",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Ford Ka 2019",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "22",
+        "modelo_codigo": "8149",
+        "ano_codigo": "2019-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 43.407,00",
+        "brand": "Ford",
+        "model": "Ka 1.0 S TiVCT Flex 5p",
+        "modelYear": 2019,
+        "fuel": "Flex",
+        "codeFipe": "003448-7",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Toyota Corolla 2022",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "56",
+        "modelo_codigo": "9300",
+        "ano_codigo": "2022-5"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 129.077,00",
+        "brand": "Toyota",
+        "model": "Corolla ALTIS/A.Premiu. 2.0 Flex 16V Aut",
+        "modelYear": 2022,
+        "fuel": "Flex",
+        "codeFipe": "002112-1",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "F"
+      }
+    },
+    {
+      "apelido": "Toyota Hilux 2021",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "56",
+        "modelo_codigo": "5081",
+        "ano_codigo": "2021-1"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 199.672,00",
+        "brand": "Toyota",
+        "model": "Hilux CD SR 4x2 2.7 16V/2.7 Flex Aut.",
+        "modelYear": 2021,
+        "fuel": "Gasolina",
+        "codeFipe": "002110-5",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Jeep Renegade 2021",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "29",
+        "modelo_codigo": "7187",
+        "ano_codigo": "2021-3"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 90.629,00",
+        "brand": "Jeep",
+        "model": "Renegade Longitude 2.0 4x4 TB Diesel Aut",
+        "modelYear": 2021,
+        "fuel": "Diesel",
+        "codeFipe": "017037-2",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "D"
+      }
+    },
+    {
+      "apelido": "Honda Civic 2016",
+      "consulta": {
+        "tipo": "cars",
+        "marca_codigo": "25",
+        "modelo_codigo": "4010",
+        "ano_codigo": "2016-1"
+      },
+      "resposta": {
+        "vehicleType": 1,
+        "price": "R$ 72.275,00",
+        "brand": "Honda",
+        "model": "Civic Sedan LXS 1.8/1.8 Flex 16V Aut. 4p",
+        "modelYear": 2016,
+        "fuel": "Gasolina",
+        "codeFipe": "014049-0",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Honda CG 160 2022",
+      "consulta": {
+        "tipo": "motorcycles",
+        "marca_codigo": "80",
+        "modelo_codigo": "7525",
+        "ano_codigo": "2022-1"
+      },
+      "resposta": {
+        "vehicleType": 2,
+        "price": "R$ 14.467,00",
+        "brand": "HONDA",
+        "model": "CG 160 START",
+        "modelYear": 2022,
+        "fuel": "Gasolina",
+        "codeFipe": "811139-1",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Honda Biz 2021",
+      "consulta": {
+        "tipo": "motorcycles",
+        "marca_codigo": "80",
+        "modelo_codigo": "7467",
+        "ano_codigo": "2021-1"
+      },
+      "resposta": {
+        "vehicleType": 2,
+        "price": "R$ 12.565,00",
+        "brand": "HONDA",
+        "model": "BIZ 110i",
+        "modelYear": 2021,
+        "fuel": "Gasolina",
+        "codeFipe": "811138-3",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Honda Pop 110i 2023",
+      "consulta": {
+        "tipo": "motorcycles",
+        "marca_codigo": "80",
+        "modelo_codigo": "7331",
+        "ano_codigo": "2023-1"
+      },
+      "resposta": {
+        "vehicleType": 2,
+        "price": "R$ 10.833,00",
+        "brand": "HONDA",
+        "model": "POP 110i",
+        "modelYear": 2023,
+        "fuel": "Gasolina",
+        "codeFipe": "811132-4",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Yamaha Lander 250 2020",
+      "consulta": {
+        "tipo": "motorcycles",
+        "marca_codigo": "101",
+        "modelo_codigo": "4195",
+        "ano_codigo": "2020-1"
+      },
+      "resposta": {
+        "vehicleType": 2,
+        "price": "R$ 20.264,00",
+        "brand": "YAMAHA",
+        "model": "XTZ 250 LANDER 249cc/LANDER BLUEFLEX/ABS",
+        "modelYear": 2020,
+        "fuel": "Gasolina",
+        "codeFipe": "827059-7",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Yamaha Factor 150 2019",
+      "consulta": {
+        "tipo": "motorcycles",
+        "marca_codigo": "101",
+        "modelo_codigo": "7388",
+        "ano_codigo": "2019-1"
+      },
+      "resposta": {
+        "vehicleType": 2,
+        "price": "R$ 12.209,00",
+        "brand": "YAMAHA",
+        "model": "YBR 150 FACTOR ED/FLEX",
+        "modelYear": 2019,
+        "fuel": "Gasolina",
+        "codeFipe": "827099-6",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    },
+    {
+      "apelido": "Honda CB 500 2018",
+      "consulta": {
+        "tipo": "motorcycles",
+        "marca_codigo": "80",
+        "modelo_codigo": "6619",
+        "ano_codigo": "2018-1"
+      },
+      "resposta": {
+        "vehicleType": 2,
+        "price": "R$ 29.465,00",
+        "brand": "HONDA",
+        "model": "CB 500F",
+        "modelYear": 2018,
+        "fuel": "Gasolina",
+        "codeFipe": "811118-9",
+        "referenceMonth": "dezembro de 2026",
+        "fuelAcronym": "G"
+      }
+    }
+  ]
+}
