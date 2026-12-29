@@ -4,7 +4,7 @@
 1. Entre na sua conta Google.
 2. Abra a demo da aula: https://colab.research.google.com/github/beatrixzsilva/m3-turma/blob/main/aula-01/demo_fipe.ipynb
 3. Clique em **Ambiente de execução > Executar tudo**. Se aparecer um aviso dizendo que o notebook não é do Google, clique em **Executar assim mesmo**.
-4. Espere a tabela de preços aparecer no fim da página. Se apareceu, está tudo certo ✅
+4. Espere a tabela de preços aparecer no fim da página. Se apareceu, está tudo certo.
 
 Exercício intermediário (ordem do ciclo): https://colab.research.google.com/github/beatrixzsilva/m3-turma/blob/main/aula-01/exercicio_ordem.ipynb
 
