@@ -1,6 +1,6 @@
 # Aula 3 · Do notebook ao script que roda sem você
 
-**Faça os passos 1 a 7 em casa, antes da aula.** Eles levam alguns minutos e precisam de internet.
+**Faça os passos 1 a 7 em casa, antes da aula. O passo 6 é opcional.** Eles levam alguns minutos e precisam de internet.
 Nesta aula o trabalho é no seu computador, com o VS Code e o uv. Não usamos o Colab.
 
 ## Preparação (passo a passo)
@@ -29,7 +29,7 @@ cp .env.exemplo .env
 ```
 O comando é o mesmo no Windows (PowerShell) e no Mac. Se der certo, não aparece nada no terminal. A senha que está nele é de treino.
 
-**6. Gere as vendas da rede:**
+**6. (Opcional) Gere as vendas da rede.** Só para quem quiser repetir em casa a demonstração da Parte 4:
 ```
 uv run python gerar_vendas_rede.py
 ```
@@ -61,8 +61,8 @@ Deu certo se a última linha for **Tudo pronto para a Aula 3**. Se não for, a m
 | Arquivo ou pasta | Para que serve |
 |---|---|
 | `atualizar_precos.py` | Partes 1, 2 e 3: o script que a gente roda e melhora |
-| `gerar_vendas_rede.py` | cria as vendas inventadas (passo 6) |
-| `comparar_formatos.py` | Parte 4: CSV contra Parquet |
+| `gerar_vendas_rede.py` | Parte 4, a professora mostra; opcional para repetir em casa (passo 6) |
+| `comparar_formatos.py` | Parte 4, a professora mostra; opcional para repetir em casa |
 | `coletar_marcas.py` | API: para completar na aula |
 | `checar_ambiente.py` | confere o seu computador (passo 7) |
 | `exercicios/` | os enunciados, em três níveis |

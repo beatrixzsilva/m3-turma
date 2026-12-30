@@ -1,4 +1,4 @@
-# Aula 3 · Gerar as vendas de um ano da rede (faça em casa, antes da aula)
+# Aula 3 · Gerar as vendas de um ano da rede (opcional, para repetir em casa a demonstração da Parte 4)
 # Para rodar, no terminal:  uv run python gerar_vendas_rede.py
 #
 # As vendas são INVENTADAS: a rede de 40 lojas é o exemplo das aulas.

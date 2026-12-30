@@ -75,7 +75,7 @@ for pasta in ["dados", "logs"]:
     except OSError:
         errado(f"Não consigo salvar na pasta {pasta}", "passo 1 (baixe a pasta de novo, em Documentos)")
 
-# Vendas da rede, nos dois formatos
+# Vendas da rede: só um aviso, porque a Parte 4 é demonstração da professora
 if "duckdb" not in faltando:
     quantidades = []
     for arquivo in ["dados/vendas_rede.csv", "dados/vendas_rede.parquet"]:
@@ -86,7 +86,7 @@ if "duckdb" not in faltando:
     if quantidades[0] > 0 and quantidades[0] == quantidades[1]:
         certo(f"Vendas da rede geradas em CSV e em Parquet ({quantidades[0]} linhas)")
     else:
-        errado("Vendas da rede não geradas, ou incompletas", "passo 6 (gerar_vendas_rede.py)")
+        print("[aviso]  Vendas da rede não geradas, ou incompletas. Não tem problema: o passo 6 do LEIA-ME é opcional.")
 
 # FIPE: só um aviso, porque a aula tem dados de reserva
 if "requests" not in faltando:
