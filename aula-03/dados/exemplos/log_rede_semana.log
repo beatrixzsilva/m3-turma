@@ -1,0 +1,29 @@
+# Log INVENTADO para a aula: a rede de 40 lojas é o exemplo do curso. A coleta roda todo dia, às 2h05.
+29/12/2026 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+29/12/2026 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+29/12/2026 02:05:09 | INFO | coleta_vendas | etapa de ingestão: 40 lojas recebidas, 1385 vendas
+29/12/2026 02:05:09 | INFO | coleta_vendas | Terminou: 1385 vendas salvas
+30/12/2026 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+30/12/2026 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+30/12/2026 02:05:09 | INFO | coleta_vendas | etapa de ingestão: 40 lojas recebidas, 1402 vendas
+30/12/2026 02:05:09 | INFO | coleta_vendas | Terminou: 1402 vendas salvas
+31/12/2026 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+31/12/2026 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+31/12/2026 02:05:32 | WARNING | coleta_vendas | etapa de ingestão: a Loja 17 demorou a responder. Tentando de novo
+31/12/2026 02:05:41 | INFO | coleta_vendas | etapa de ingestão: 40 lojas recebidas, 1977 vendas
+31/12/2026 02:05:41 | INFO | coleta_vendas | Terminou: 1977 vendas salvas
+01/01/2027 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+01/01/2027 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+01/01/2027 02:05:09 | INFO | coleta_vendas | etapa de ingestão: 40 lojas recebidas, 412 vendas
+01/01/2027 02:05:09 | INFO | coleta_vendas | Terminou: 412 vendas salvas
+02/01/2027 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+02/01/2027 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+02/01/2027 02:05:09 | INFO | coleta_vendas | etapa de ingestão: 40 lojas recebidas, 1561 vendas
+02/01/2027 02:05:09 | INFO | coleta_vendas | Terminou: 1561 vendas salvas
+03/01/2027 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+03/01/2027 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+03/01/2027 02:05:09 | INFO | coleta_vendas | etapa de ingestão: 40 lojas recebidas, 1498 vendas
+03/01/2027 02:05:09 | INFO | coleta_vendas | Terminou: 1498 vendas salvas
+04/01/2027 02:05:01 | INFO | coleta_vendas | Começou a coleta das vendas do dia anterior
+04/01/2027 02:05:01 | INFO | coleta_vendas | Senha carregada: sim
+04/01/2027 02:05:03 | ERROR | coleta_vendas | etapa de ingestão: não achei a coluna 'valor'. Colunas que chegaram: loja, data, valor_total

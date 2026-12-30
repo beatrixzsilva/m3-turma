@@ -1,0 +1,602 @@
+[
+  {
+    "code": "3060",
+    "name": "750 VIRAGO"
+  },
+  {
+    "code": "11862",
+    "name": "AEROX CONNECTED ABS"
+  },
+  {
+    "code": "3061",
+    "name": "AXIS 90"
+  },
+  {
+    "code": "9950",
+    "name": "BW S 50"
+  },
+  {
+    "code": "3063",
+    "name": "CRYPTON 100"
+  },
+  {
+    "code": "3064",
+    "name": "DT 180-Z TRAIL"
+  },
+  {
+    "code": "3065",
+    "name": "DT 200"
+  },
+  {
+    "code": "3066",
+    "name": "DT 200 R"
+  },
+  {
+    "code": "3067",
+    "name": "FAZER 600/ FZ6 S"
+  },
+  {
+    "code": "9777",
+    "name": "FLUO 125 ABS"
+  },
+  {
+    "code": "11969",
+    "name": "FLUO 125 CONNECTED "
+  },
+  {
+    "code": "12142",
+    "name": "FZ15 150 FAZER CONNECTED DEADPOOL"
+  },
+  {
+    "code": "11330",
+    "name": "FZ15 150 FAZER CONNECTED FLEX"
+  },
+  {
+    "code": "10084",
+    "name": "FZ15 150 FAZER FLEX"
+  },
+  {
+    "code": "9240",
+    "name": "FZ25 250 FAZER CAPITÃ MARVEL FLEX"
+  },
+  {
+    "code": "11245",
+    "name": "FZ25 250 FAZER CONNECTED"
+  },
+  {
+    "code": "8143",
+    "name": "FZ25 250 FAZER FLEX"
+  },
+  {
+    "code": "9241",
+    "name": "FZ25 250 FAZER PANTERA NEGRA FLEX"
+  },
+  {
+    "code": "9951",
+    "name": "FZ25 FAZER THOR FLEX"
+  },
+  {
+    "code": "4571",
+    "name": "FZ6 N"
+  },
+  {
+    "code": "3068",
+    "name": "FZR 1000"
+  },
+  {
+    "code": "3069",
+    "name": "FZR 600"
+  },
+  {
+    "code": "3070",
+    "name": "JOG 50"
+  },
+  {
+    "code": "3071",
+    "name": "JOG TEEN 50"
+  },
+  {
+    "code": "3072",
+    "name": "MAJESTY YP 250"
+  },
+  {
+    "code": "4211",
+    "name": "MT-01 1.670cc"
+  },
+  {
+    "code": "9638",
+    "name": "MT-03 321 ABS Homem de Ferro"
+  },
+  {
+    "code": "7527",
+    "name": "MT-03 321/ABS"
+  },
+  {
+    "code": "4593",
+    "name": "MT-03 660cc"
+  },
+  {
+    "code": "11440",
+    "name": "MT-03 CONNECTED 321cc ABS"
+  },
+  {
+    "code": "11441",
+    "name": "MT-07 CONNECTED 689cc ABS"
+  },
+  {
+    "code": "7145",
+    "name": "MT-07/MT-07 ABS 689cc"
+  },
+  {
+    "code": "7064",
+    "name": "MT-09 850cc/ABS"
+  },
+  {
+    "code": "7470",
+    "name": "MT-09 TRACER"
+  },
+  {
+    "code": "8804",
+    "name": "MT-09 TRACER 900 GT"
+  },
+  {
+    "code": "3073",
+    "name": "NEO AT 115cc"
+  },
+  {
+    "code": "4378",
+    "name": "NEO AUTOMATIC 115cc"
+  },
+  {
+    "code": "7786",
+    "name": "NEO AUTOMATIC 125cc"
+  },
+  {
+    "code": "11359",
+    "name": "NEOS CONNECTED (Elétrica)"
+  },
+  {
+    "code": "7528",
+    "name": "NMAX 160"
+  },
+  {
+    "code": "10231",
+    "name": "NMAX Connected 160 ABS"
+  },
+  {
+    "code": "10619",
+    "name": "NMAX Connected MANDALORIAN 160 ABS"
+  },
+  {
+    "code": "10232",
+    "name": "NMAX Connected SE 160 ABS"
+  },
+  {
+    "code": "9670",
+    "name": "NMAX HOMEM ARANHA 160 ABS"
+  },
+  {
+    "code": "9203",
+    "name": "NMAX STAR WARS 160 ABS"
+  },
+  {
+    "code": "3074",
+    "name": "RD 135"
+  },
+  {
+    "code": "3075",
+    "name": "RD 350 LC/ R"
+  },
+  {
+    "code": "3076",
+    "name": "RDZ 125"
+  },
+  {
+    "code": "3077",
+    "name": "RDZ 135"
+  },
+  {
+    "code": "3078",
+    "name": "ROYAL STAR 1300"
+  },
+  {
+    "code": "5163",
+    "name": "T115 CRYPTON ED"
+  },
+  {
+    "code": "6477",
+    "name": "T115 CRYPTON ED PENELOPE"
+  },
+  {
+    "code": "5164",
+    "name": "T115 CRYPTON K"
+  },
+  {
+    "code": "3079",
+    "name": "TDM 225"
+  },
+  {
+    "code": "3080",
+    "name": "TDM 850"
+  },
+  {
+    "code": "3081",
+    "name": "TDM 900"
+  },
+  {
+    "code": "3082",
+    "name": "TDR 180"
+  },
+  {
+    "code": "6677",
+    "name": "TMAX 530"
+  },
+  {
+    "code": "12182",
+    "name": "TRACER 7"
+  },
+  {
+    "code": "3083",
+    "name": "TRX 850"
+  },
+  {
+    "code": "4483",
+    "name": "TT-R 125 E"
+  },
+  {
+    "code": "4484",
+    "name": "TT-R 125 LE"
+  },
+  {
+    "code": "7177",
+    "name": "TT-R 125 LWE"
+  },
+  {
+    "code": "4485",
+    "name": "TT-R 230"
+  },
+  {
+    "code": "3084",
+    "name": "V-MAX 1200"
+  },
+  {
+    "code": "6678",
+    "name": "V-MAX 1700"
+  },
+  {
+    "code": "3085",
+    "name": "WR 200"
+  },
+  {
+    "code": "11392",
+    "name": "WR 250 F"
+  },
+  {
+    "code": "3086",
+    "name": "WR 426 F"
+  },
+  {
+    "code": "9782",
+    "name": "WR 450 F"
+  },
+  {
+    "code": "3087",
+    "name": "XJ 600"
+  },
+  {
+    "code": "5165",
+    "name": "XJ6 F"
+  },
+  {
+    "code": "6764",
+    "name": "XJ6 N SP"
+  },
+  {
+    "code": "5166",
+    "name": "XJ6 N/ABS"
+  },
+  {
+    "code": "3088",
+    "name": "XJR 1200"
+  },
+  {
+    "code": "9034",
+    "name": "XMAX 250 ABS"
+  },
+  {
+    "code": "9851",
+    "name": "XMAX 250 ABS Darth Vader"
+  },
+  {
+    "code": "11288",
+    "name": "XMAX 250 CONNECTED "
+  },
+  {
+    "code": "11587",
+    "name": "XMAX 300 CONNECTED "
+  },
+  {
+    "code": "5523",
+    "name": "XT 1200 Z  SUPER TÉNÉRÉ/ DX"
+  },
+  {
+    "code": "12057",
+    "name": "XT 1200 Z S.TÉNÉRÉ 60th ANNIVERSARY"
+  },
+  {
+    "code": "3091",
+    "name": "XT 225"
+  },
+  {
+    "code": "3092",
+    "name": "XT 600 E"
+  },
+  {
+    "code": "3093",
+    "name": "XT 600 Z TENERE"
+  },
+  {
+    "code": "3094",
+    "name": "XT 660 R"
+  },
+  {
+    "code": "5738",
+    "name": "XT 660Z TÉNÉRÉ"
+  },
+  {
+    "code": "3095",
+    "name": "XTZ 125 E"
+  },
+  {
+    "code": "3096",
+    "name": "XTZ 125 K"
+  },
+  {
+    "code": "4486",
+    "name": "XTZ 125 XE"
+  },
+  {
+    "code": "4487",
+    "name": "XTZ 125 XK"
+  },
+  {
+    "code": "6765",
+    "name": "XTZ 150  CROSSER E/FLEX"
+  },
+  {
+    "code": "6766",
+    "name": "XTZ 150  CROSSER ED /FLEX"
+  },
+  {
+    "code": "8190",
+    "name": "XTZ 150 CROSSER S FLEX"
+  },
+  {
+    "code": "8191",
+    "name": "XTZ 150 CROSSER Z FLEX"
+  },
+  {
+    "code": "12154",
+    "name": "XTZ 150 CROSSER Z WOLVERINE"
+  },
+  {
+    "code": "4195",
+    "name": "XTZ 250 LANDER 249cc/LANDER BLUEFLEX/ABS"
+  },
+  {
+    "code": "9242",
+    "name": "XTZ 250 LANDER CAPITÃO AMÉRICA FLEX ABS"
+  },
+  {
+    "code": "11289",
+    "name": "XTZ 250 LANDER CONNECTED"
+  },
+  {
+    "code": "5442",
+    "name": "XTZ 250 TENERE/TENERE BLUEFLEX"
+  },
+  {
+    "code": "4658",
+    "name": "XTZ 250X"
+  },
+  {
+    "code": "11700",
+    "name": "XTZ 700 TÉNÉRÉ"
+  },
+  {
+    "code": "3097",
+    "name": "XTZ 750 S TENERE"
+  },
+  {
+    "code": "3098",
+    "name": "XV 1100 VIRAGO"
+  },
+  {
+    "code": "3099",
+    "name": "XV 250 VIRAGO"
+  },
+  {
+    "code": "3100",
+    "name": "XV 535 S VIRAGO"
+  },
+  {
+    "code": "3089",
+    "name": "XVS 1100 DRAG STAR"
+  },
+  {
+    "code": "3090",
+    "name": "XVS 650 DRAG STAR"
+  },
+  {
+    "code": "4956",
+    "name": "XVS 950 MIDNIGHT STAR"
+  },
+  {
+    "code": "3101",
+    "name": "YBR 125 E"
+  },
+  {
+    "code": "3102",
+    "name": "YBR 125 ED"
+  },
+  {
+    "code": "4742",
+    "name": "YBR 125 FACTOR E"
+  },
+  {
+    "code": "4743",
+    "name": "YBR 125 FACTOR ED/FACTOR EDITION"
+  },
+  {
+    "code": "4744",
+    "name": "YBR 125 FACTOR K/ FACTOR K1"
+  },
+  {
+    "code": "6568",
+    "name": "YBR 125 FACTOR PRO E"
+  },
+  {
+    "code": "6569",
+    "name": "YBR 125 FACTOR PRO K"
+  },
+  {
+    "code": "3103",
+    "name": "YBR 125 K"
+  },
+  {
+    "code": "7648",
+    "name": "YBR 125i FACTOR ED/FLEX"
+  },
+  {
+    "code": "11334",
+    "name": "YBR 150 FACTOR DX FLEX"
+  },
+  {
+    "code": "7387",
+    "name": "YBR 150 FACTOR E/FLEX"
+  },
+  {
+    "code": "7388",
+    "name": "YBR 150 FACTOR ED/FLEX"
+  },
+  {
+    "code": "11335",
+    "name": "YBR 150 FACTOR FLEX"
+  },
+  {
+    "code": "4080",
+    "name": "YFM 250 BRUIN 230cc"
+  },
+  {
+    "code": "4196",
+    "name": "YFM 350 GRIZZLY 350cc"
+  },
+  {
+    "code": "4081",
+    "name": "YFM 660R 660cc"
+  },
+  {
+    "code": "4582",
+    "name": "YFM 700R 686cc"
+  },
+  {
+    "code": "4082",
+    "name": "YFM 80 79cc"
+  },
+  {
+    "code": "4083",
+    "name": "YFS 200 BLASTER 195cc"
+  },
+  {
+    "code": "4583",
+    "name": "YFZ 450/ YZ 450 F 449cc"
+  },
+  {
+    "code": "6605",
+    "name": "YS 150 FAZER ED/FLEX"
+  },
+  {
+    "code": "6606",
+    "name": "YS 150 FAZER SED/ FLEX"
+  },
+  {
+    "code": "3871",
+    "name": "YS 250 FAZER/ FAZER L. EDITION /BLUEFLEX"
+  },
+  {
+    "code": "3104",
+    "name": "YZ 125"
+  },
+  {
+    "code": "3105",
+    "name": "YZ 250"
+  },
+  {
+    "code": "8805",
+    "name": "YZ 250 F 250cc"
+  },
+  {
+    "code": "8806",
+    "name": "YZ 85 LW 85cc"
+  },
+  {
+    "code": "3106",
+    "name": "YZF 1000 THUNDERACE"
+  },
+  {
+    "code": "3107",
+    "name": "YZF 600 THUNDERCAT"
+  },
+  {
+    "code": "3108",
+    "name": "YZF 750"
+  },
+  {
+    "code": "3109",
+    "name": "YZF R-1 1000"
+  },
+  {
+    "code": "10943",
+    "name": "YZF R-15 155 ABS"
+  },
+  {
+    "code": "12058",
+    "name": "YZF R-15 155 ABS 70th ANNIVERSARY"
+  },
+  {
+    "code": "7681",
+    "name": "YZF R-1M 1000"
+  },
+  {
+    "code": "7338",
+    "name": "YZF R-3 321/ABS"
+  },
+  {
+    "code": "12059",
+    "name": "YZF R-3 CONNECTED 321 ABS"
+  },
+  {
+    "code": "12060",
+    "name": "YZF R-3 CONNECTED 321 ABS 70th ANNIVERSARY"
+  },
+  {
+    "code": "12061",
+    "name": "YZF R-3 World GP 60th ANNIVERSARY ED."
+  },
+  {
+    "code": "3943",
+    "name": "YZF R-6 600"
+  },
+  {
+    "code": "12300",
+    "name": "YZF R-7 689 ABS"
+  },
+  {
+    "code": "12301",
+    "name": "YZF R-7 689 ABS 70th ANNIVERSARY"
+  },
+  {
+    "code": "11984",
+    "name": "ZR 125 CONNECTED"
+  }
+]

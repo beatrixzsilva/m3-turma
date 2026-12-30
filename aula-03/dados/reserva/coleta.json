@@ -1,0 +1,11 @@
+{
+  "coletado_em": "29/12/2026",
+  "fonte": "https://fipe.parallelum.com.br/api/v2",
+  "observacao": "Respostas da API FIPE (serviço independente que replica a tabela FIPE), do jeito que vieram.",
+  "marcas_com_modelos": {
+    "80": "HONDA",
+    "101": "YAMAHA",
+    "99": "SUZUKI",
+    "67": "BMW"
+  }
+}

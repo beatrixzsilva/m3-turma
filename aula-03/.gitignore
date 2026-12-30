@@ -1,0 +1,13 @@
+# Segredos: nunca vão para o GitHub
+.env
+
+# Ambiente do Python (o "uv sync" recria)
+.venv/
+__pycache__/
+
+# Criados quando os scripts rodam
+logs/
+dados/vendas_rede*
+dados/precos_atuais.csv
+dados/marcas_*.json
+dados/modelos_*.json
