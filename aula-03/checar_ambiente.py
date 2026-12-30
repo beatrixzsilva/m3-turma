@@ -88,14 +88,14 @@ if "duckdb" not in faltando:
     else:
         print("[aviso]  Vendas da rede não geradas, ou incompletas. Não tem problema: o passo 6 do LEIA-ME é opcional.")
 
-# FIPE: só um aviso, porque a aula tem dados de reserva
+# IBGE: só um aviso, porque a aula tem dados de reserva
 if "requests" not in faltando:
     try:
-        r = requests.get("https://fipe.parallelum.com.br/api/v2/motorcycles/brands", timeout=8)
+        r = requests.get("https://servicodados.ibge.gov.br/api/v2/censos/nomes/maria", timeout=8)
         r.raise_for_status()
-        certo("A FIPE respondeu")
+        certo("O IBGE respondeu")
     except requests.RequestException:
-        print("[aviso]  A FIPE não respondeu agora. Não tem problema: a aula tem dados de reserva.")
+        print("[aviso]  O IBGE não respondeu agora. Não tem problema: a aula tem dados de reserva.")
 
 print()
 if problemas:

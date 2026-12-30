@@ -1,0 +1,108 @@
+[
+  {
+    "localidade": "26",
+    "sexo": "m",
+    "res": [
+      {
+        "nome": "JOSE",
+        "frequencia": 494311,
+        "ranking": 1
+      },
+      {
+        "nome": "JOAO",
+        "frequencia": 136767,
+        "ranking": 2
+      },
+      {
+        "nome": "ANTONIO",
+        "frequencia": 106092,
+        "ranking": 3
+      },
+      {
+        "nome": "CARLOS",
+        "frequencia": 64595,
+        "ranking": 4
+      },
+      {
+        "nome": "SEVERINO",
+        "frequencia": 63466,
+        "ranking": 5
+      },
+      {
+        "nome": "PAULO",
+        "frequencia": 56998,
+        "ranking": 6
+      },
+      {
+        "nome": "LUIZ",
+        "frequencia": 53220,
+        "ranking": 7
+      },
+      {
+        "nome": "PEDRO",
+        "frequencia": 52573,
+        "ranking": 8
+      },
+      {
+        "nome": "FRANCISCO",
+        "frequencia": 50654,
+        "ranking": 9
+      },
+      {
+        "nome": "MANOEL",
+        "frequencia": 48817,
+        "ranking": 10
+      },
+      {
+        "nome": "MARCOS",
+        "frequencia": 43423,
+        "ranking": 11
+      },
+      {
+        "nome": "LUCAS",
+        "frequencia": 42077,
+        "ranking": 12
+      },
+      {
+        "nome": "CICERO",
+        "frequencia": 40203,
+        "ranking": 13
+      },
+      {
+        "nome": "GABRIEL",
+        "frequencia": 29338,
+        "ranking": 14
+      },
+      {
+        "nome": "LUIS",
+        "frequencia": 28718,
+        "ranking": 15
+      },
+      {
+        "nome": "DANIEL",
+        "frequencia": 27923,
+        "ranking": 16
+      },
+      {
+        "nome": "EDUARDO",
+        "frequencia": 27825,
+        "ranking": 17
+      },
+      {
+        "nome": "RAFAEL",
+        "frequencia": 27310,
+        "ranking": 18
+      },
+      {
+        "nome": "ANDRE",
+        "frequencia": 24292,
+        "ranking": 19
+      },
+      {
+        "nome": "BRUNO",
+        "frequencia": 24130,
+        "ranking": 20
+      }
+    ]
+  }
+]

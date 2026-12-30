@@ -63,15 +63,17 @@ Deu certo se a última linha for **Tudo pronto para a Aula 3**. Se não for, a m
 | `atualizar_precos.py` | Partes 1, 2 e 3: o script que a gente roda e melhora |
 | `gerar_vendas_rede.py` | Parte 4, a professora mostra; opcional para repetir em casa (passo 6) |
 | `comparar_formatos.py` | Parte 4, a professora mostra; opcional para repetir em casa |
-| `coletar_marcas.py` | API: para completar na aula |
+| `coletar_nomes.py` | API: para completar na aula |
 | `checar_ambiente.py` | confere o seu computador (passo 7) |
 | `exercicios/` | os enunciados, em três níveis |
 | `dados/` | os arquivos que os scripts leem e salvam |
 | `dados/exemplos/` | o log da rede, inventado, para ler na aula |
-| `dados/reserva/` | respostas da FIPE coletadas em 29/12/2026, para quando a FIPE não responder |
+| `dados/reserva/` | respostas do IBGE coletadas em 30/12/2026, para quando o IBGE não responder |
 | `logs/` | aparece quando você roda: guarda o que aconteceu |
 | `.env.exemplo` | modelo do `.env`, sem senha de verdade |
 | `.gitignore` | a lista do que não vai para o GitHub, como o `.env` |
 | `pyproject.toml`, `uv.lock` e `.python-version` | a lista de pacotes e a versão do Python que o uv usa |
 
 Os preços são da Tabela FIPE, do mesmo arquivo da Aula 1. No `fipe_precos_segunda.csv`, o nome da coluna de preço foi trocado de propósito.
+
+Os nomes da parte de API são do IBGE (Censo 2010).

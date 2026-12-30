@@ -1,0 +1,108 @@
+[
+  {
+    "localidade": "26",
+    "sexo": "f",
+    "res": [
+      {
+        "nome": "MARIA",
+        "frequencia": 835664,
+        "ranking": 1
+      },
+      {
+        "nome": "ANA",
+        "frequencia": 131265,
+        "ranking": 2
+      },
+      {
+        "nome": "JOSEFA",
+        "frequencia": 69241,
+        "ranking": 3
+      },
+      {
+        "nome": "SEVERINA",
+        "frequencia": 45954,
+        "ranking": 4
+      },
+      {
+        "nome": "ADRIANA",
+        "frequencia": 27101,
+        "ranking": 5
+      },
+      {
+        "nome": "JULIANA",
+        "frequencia": 22826,
+        "ranking": 6
+      },
+      {
+        "nome": "AMANDA",
+        "frequencia": 21063,
+        "ranking": 7
+      },
+      {
+        "nome": "CICERA",
+        "frequencia": 20602,
+        "ranking": 8
+      },
+      {
+        "nome": "ANTONIA",
+        "frequencia": 20176,
+        "ranking": 9
+      },
+      {
+        "nome": "SANDRA",
+        "frequencia": 20167,
+        "ranking": 10
+      },
+      {
+        "nome": "FRANCISCA",
+        "frequencia": 19890,
+        "ranking": 11
+      },
+      {
+        "nome": "ALINE",
+        "frequencia": 19777,
+        "ranking": 12
+      },
+      {
+        "nome": "PATRICIA",
+        "frequencia": 19737,
+        "ranking": 13
+      },
+      {
+        "nome": "JESSICA",
+        "frequencia": 19505,
+        "ranking": 14
+      },
+      {
+        "nome": "LUCIANA",
+        "frequencia": 19253,
+        "ranking": 15
+      },
+      {
+        "nome": "ELIANE",
+        "frequencia": 18812,
+        "ranking": 16
+      },
+      {
+        "nome": "MARCIA",
+        "frequencia": 17747,
+        "ranking": 17
+      },
+      {
+        "nome": "VITORIA",
+        "frequencia": 16987,
+        "ranking": 18
+      },
+      {
+        "nome": "FERNANDA",
+        "frequencia": 16792,
+        "ranking": 19
+      },
+      {
+        "nome": "CARLA",
+        "frequencia": 16326,
+        "ranking": 20
+      }
+    ]
+  }
+]
