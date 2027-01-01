@@ -1,0 +1,1353 @@
+[
+  {
+    "id_filme": "F01",
+    "titulo": "O Último Bonde de Olinda",
+    "ano": 1978,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "duracao_min": 104,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A01",
+        "nome": "Iracema Valadares",
+        "personagem": "Dona Cida"
+      },
+      {
+        "id_ator": "A05",
+        "nome": "Marieta Nóbrega Sales",
+        "personagem": "Duda"
+      },
+      {
+        "id_ator": "A02",
+        "nome": "Tobias Ferrão",
+        "personagem": "Rubens"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Coruja de Ouro de melhor filme",
+        "ano": 1979
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-27T18:23:00Z"
+    }
+  },
+  {
+    "id_filme": "F02",
+    "titulo": "Chuva sobre o Capibaribe",
+    "ano": 1983,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 97,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a bibliotecária"
+      },
+      {
+        "id_ator": "A06",
+        "nome": "Otaviano Queiroga",
+        "personagem": "Tibério"
+      },
+      {
+        "id_ator": "A02",
+        "nome": "Tobias Ferrão",
+        "personagem": "Rubens"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-15T16:39:00Z"
+    }
+  },
+  {
+    "id_filme": "F03",
+    "titulo": "A Sanfona de Prata",
+    "ano": 1986,
+    "generos": [
+      "Musical",
+      "Comédia"
+    ],
+    "duracao_min": 92,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A10",
+        "nome": "Evandro Taperoá",
+        "personagem": "o vizinho"
+      },
+      {
+        "id_ator": "A03",
+        "nome": "Lucinda Paraguaçu",
+        "personagem": "Duda"
+      },
+      {
+        "id_ator": "A05",
+        "nome": "Marieta Nóbrega Sales",
+        "personagem": "a avó"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-16T12:49:00Z"
+    }
+  },
+  {
+    "id_filme": "F04",
+    "titulo": "Detetive Rubens e o Cofre Azul",
+    "ano": 1989,
+    "generos": [
+      "Suspense",
+      "Comédia"
+    ],
+    "duracao_min": 101,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A04",
+        "nome": "Heitor Bragança Lins",
+        "personagem": "o maquinista"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A06",
+        "nome": "Otaviano Queiroga",
+        "personagem": "o inventor"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-14T14:55:00Z"
+    }
+  },
+  {
+    "id_filme": "F05",
+    "titulo": "Verão no Pontal",
+    "ano": 1992,
+    "generos": [
+      "Romance",
+      "Comédia"
+    ],
+    "duracao_min": 95,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A11",
+        "nome": "Rosalba Quintanilha",
+        "personagem": "a cientista"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "Lia"
+      },
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "a jornalista"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-18T12:40:00Z"
+    }
+  },
+  {
+    "id_filme": "F06",
+    "titulo": "Os Guardiões da Represa",
+    "ano": 1995,
+    "generos": [
+      "Aventura",
+      "Família"
+    ],
+    "duracao_min": 110,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "a bibliotecária"
+      },
+      {
+        "id_ator": "A06",
+        "nome": "Otaviano Queiroga",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A04",
+        "nome": "Heitor Bragança Lins",
+        "personagem": "o padeiro"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-20T11:20:00Z"
+    }
+  },
+  {
+    "id_filme": "F07",
+    "titulo": "Carta para Marte",
+    "ano": 1998,
+    "generos": [
+      "Ficção científica",
+      "Drama"
+    ],
+    "duracao_min": 118,
+    "classificacao": "10 anos",
+    "elenco": [
+      {
+        "id_ator": "A12",
+        "nome": "Juvenal Brito Coelho",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A15",
+        "nome": "Noêmia Barreto Lago",
+        "personagem": "Marina"
+      },
+      {
+        "id_ator": "A14",
+        "nome": "Wanderley Pimentel Sá",
+        "personagem": "o sanfoneiro"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Lente Nova de melhor roteiro",
+        "ano": 1999
+      },
+      {
+        "premio": "Coruja de Ouro de melhor atriz",
+        "ano": 1999
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-04T18:16:00Z"
+    }
+  },
+  {
+    "id_filme": "F08",
+    "titulo": "O Segredo da Ilha das Garças",
+    "ano": 2000,
+    "generos": [
+      "Aventura",
+      "Suspense"
+    ],
+    "duracao_min": 106,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A17",
+        "nome": "Lindalva Tavares Rios",
+        "personagem": "a delegada"
+      },
+      {
+        "id_ator": "A11",
+        "nome": "Rosalba Quintanilha",
+        "personagem": "a médica"
+      },
+      {
+        "id_ator": "A10",
+        "nome": "Evandro Taperoá",
+        "personagem": "Bento"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-20T18:00:00Z"
+    }
+  },
+  {
+    "id_filme": "F09",
+    "titulo": "Frevo à Meia-Noite",
+    "ano": 2002,
+    "generos": [
+      "Musical",
+      "Drama"
+    ],
+    "duracao_min": 99,
+    "classificacao": "10 anos",
+    "elenco": [
+      {
+        "id_ator": "A08",
+        "nome": "Cândido Rebouças Neto",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A02",
+        "nome": "Tobias Ferrão",
+        "personagem": "o vizinho"
+      },
+      {
+        "id_ator": "A12",
+        "nome": "Juvenal Brito Coelho",
+        "personagem": "Joca"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-29T19:06:00Z"
+    }
+  },
+  {
+    "id_filme": "F10",
+    "titulo": "Planeta Laranja",
+    "ano": 2004,
+    "generos": [
+      "Animação",
+      "Família"
+    ],
+    "duracao_min": 84,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A16",
+        "nome": "Gilvan Esperança",
+        "personagem": "o padeiro"
+      },
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "a avó"
+      },
+      {
+        "id_ator": "A14",
+        "nome": "Wanderley Pimentel Sá",
+        "personagem": "o maquinista"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-12T15:48:00Z"
+    }
+  },
+  {
+    "id_filme": "F11",
+    "titulo": "A Padaria da Rua Sete",
+    "ano": 2006,
+    "generos": [
+      "Comédia"
+    ],
+    "duracao_min": 90,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A18",
+        "nome": "Raimundo Caxangá",
+        "personagem": "o maquinista"
+      },
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "a médica"
+      },
+      {
+        "id_ator": "A03",
+        "nome": "Lucinda Paraguaçu",
+        "personagem": "Duda"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-08T17:24:00Z"
+    }
+  },
+  {
+    "id_filme": "F12",
+    "titulo": "Corrida no Sertão Vermelho",
+    "ano": 2008,
+    "generos": [
+      "Ação",
+      "Aventura"
+    ],
+    "duracao_min": 112,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "a bibliotecária"
+      },
+      {
+        "id_ator": "A18",
+        "nome": "Raimundo Caxangá",
+        "personagem": "o maquinista"
+      },
+      {
+        "id_ator": "A17",
+        "nome": "Lindalva Tavares Rios",
+        "personagem": "a professora"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-16T14:20:00Z"
+    }
+  },
+  {
+    "id_filme": "F13",
+    "titulo": "Quando o Trem Parou",
+    "ano": 2010,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 121,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "a delegada"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A02",
+        "nome": "Tobias Ferrão",
+        "personagem": "o vigia"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Coruja de Ouro de melhor filme",
+        "ano": 2011
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-17T20:05:00Z"
+    }
+  },
+  {
+    "id_filme": "F14",
+    "titulo": "Robôs de Papelão",
+    "ano": 2011,
+    "generos": [
+      "Animação",
+      "Comédia",
+      "Família"
+    ],
+    "duracao_min": 88,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A20",
+        "nome": "Fabrício Lustosa",
+        "personagem": "o vigia"
+      },
+      {
+        "id_ator": "A18",
+        "nome": "Raimundo Caxangá",
+        "personagem": "o capitão"
+      },
+      {
+        "id_ator": "A01",
+        "nome": "Iracema Valadares",
+        "personagem": "a delegada"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-14T13:17:00Z"
+    }
+  },
+  {
+    "id_filme": "F15",
+    "titulo": "A Herdeira do Cais",
+    "ano": 2012,
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "duracao_min": 115,
+    "classificacao": "16 anos",
+    "elenco": [
+      {
+        "id_ator": "A22",
+        "nome": "Davi Albuquerque Pena",
+        "personagem": "Seu Zé"
+      },
+      {
+        "id_ator": "A11",
+        "nome": "Rosalba Quintanilha",
+        "personagem": "Lia"
+      },
+      {
+        "id_ator": "A15",
+        "nome": "Noêmia Barreto Lago",
+        "personagem": "Dona Cida"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-07T20:04:00Z"
+    }
+  },
+  {
+    "id_filme": "F16",
+    "titulo": "Doze Andares Abaixo",
+    "ano": 2013,
+    "generos": [
+      "Terror",
+      "Suspense"
+    ],
+    "duracao_min": 94,
+    "classificacao": "18 anos",
+    "elenco": [
+      {
+        "id_ator": "A23",
+        "nome": "Yasmin Frota Leal",
+        "personagem": "Duda"
+      },
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "Marina"
+      },
+      {
+        "id_ator": "A11",
+        "nome": "Rosalba Quintanilha",
+        "personagem": "Nina"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-31T12:51:00Z"
+    }
+  },
+  {
+    "id_filme": "F17",
+    "titulo": "Maré Alta em Boa Viagem",
+    "ano": 2014,
+    "generos": [
+      "Comédia",
+      "Romance"
+    ],
+    "duracao_min": 98,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A24",
+        "nome": "Caio Vasconcelos Ilha",
+        "personagem": "Bento"
+      },
+      {
+        "id_ator": "A17",
+        "nome": "Lindalva Tavares Rios",
+        "personagem": "a professora"
+      },
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "a professora"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-25T20:35:00Z"
+    }
+  },
+  {
+    "id_filme": "F18",
+    "titulo": "O Inventor de Nuvens",
+    "ano": 2015,
+    "generos": [
+      "Ficção científica",
+      "Família"
+    ],
+    "duracao_min": 102,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "Lia"
+      },
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "a professora"
+      },
+      {
+        "id_ator": "A15",
+        "nome": "Noêmia Barreto Lago",
+        "personagem": "a pescadora"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-09T19:26:00Z"
+    }
+  },
+  {
+    "id_filme": "F19",
+    "titulo": "Pedalando até Caruaru",
+    "ano": 2016,
+    "generos": [
+      "Documentário"
+    ],
+    "duracao_min": 76,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A25",
+        "nome": "Bianca Sobreira",
+        "personagem": "a professora"
+      },
+      {
+        "id_ator": "A20",
+        "nome": "Fabrício Lustosa",
+        "personagem": "o motorista"
+      },
+      {
+        "id_ator": "A01",
+        "nome": "Iracema Valadares",
+        "personagem": "a médica"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Mostra Ventos do Agreste, prêmio do público",
+        "ano": 2016
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-03T12:31:00Z"
+    }
+  },
+  {
+    "id_filme": "F20",
+    "titulo": "A Casa dos Relógios Parados",
+    "ano": 2017,
+    "generos": [
+      "Terror"
+    ],
+    "duracao_min": 96,
+    "classificacao": "16 anos",
+    "elenco": [
+      {
+        "id_ator": "A26",
+        "nome": "Igor Matias Canuto",
+        "personagem": "o vigia"
+      },
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "Nina"
+      },
+      {
+        "id_ator": "A22",
+        "nome": "Davi Albuquerque Pena",
+        "personagem": "Tibério"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-10T14:13:00Z"
+    }
+  },
+  {
+    "id_filme": "F21",
+    "titulo": "Sinal Fraco",
+    "ano": 2018,
+    "generos": [
+      "Suspense",
+      "Ficção científica"
+    ],
+    "duracao_min": 108,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A27",
+        "nome": "Larissa Pontual",
+        "personagem": "Duda"
+      },
+      {
+        "id_ator": "A12",
+        "nome": "Juvenal Brito Coelho",
+        "personagem": "o capitão"
+      },
+      {
+        "id_ator": "A24",
+        "nome": "Caio Vasconcelos Ilha",
+        "personagem": "o prefeito"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-19T16:30:00Z"
+    }
+  },
+  {
+    "id_filme": "F22",
+    "titulo": "Os Vizinhos do 302",
+    "ano": 2018,
+    "generos": [
+      "Comédia"
+    ],
+    "duracao_min": 93,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A04",
+        "nome": "Heitor Bragança Lins",
+        "personagem": "o vizinho"
+      },
+      {
+        "id_ator": "A26",
+        "nome": "Igor Matias Canuto",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A03",
+        "nome": "Lucinda Paraguaçu",
+        "personagem": "a bibliotecária"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-11T11:07:00Z"
+    }
+  },
+  {
+    "id_filme": "F23",
+    "titulo": "Jangada de Vidro",
+    "ano": 2019,
+    "generos": [
+      "Drama",
+      "Aventura"
+    ],
+    "duracao_min": 117,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A28",
+        "nome": "Ícaro Montenegro Paz",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A22",
+        "nome": "Davi Albuquerque Pena",
+        "personagem": "o motorista"
+      },
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "Lia"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Lente Nova de melhor fotografia",
+        "ano": 2020
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-22T15:37:00Z"
+    }
+  },
+  {
+    "id_filme": "F24",
+    "titulo": "Missão Caranguejo-Uçá",
+    "ano": 2020,
+    "generos": [
+      "Animação",
+      "Aventura"
+    ],
+    "duracao_min": 86,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A29",
+        "nome": "Talita Gouveia Brum",
+        "personagem": "a bibliotecária"
+      },
+      {
+        "id_ator": "A23",
+        "nome": "Yasmin Frota Leal",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A20",
+        "nome": "Fabrício Lustosa",
+        "personagem": "Rubens"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-10T19:42:00Z"
+    }
+  },
+  {
+    "id_filme": "F25",
+    "titulo": "Silêncio na Biblioteca Central",
+    "ano": 2020,
+    "generos": [
+      "Suspense"
+    ],
+    "duracao_min": 100,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A08",
+        "nome": "Cândido Rebouças Neto",
+        "personagem": "o padeiro"
+      },
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "Duda"
+      },
+      {
+        "id_ator": "A17",
+        "nome": "Lindalva Tavares Rios",
+        "personagem": "Nina"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-05T12:34:00Z"
+    }
+  },
+  {
+    "id_filme": "F26",
+    "titulo": "A Última Chamada do Voo 77",
+    "ano": 2021,
+    "generos": [
+      "Ação",
+      "Suspense"
+    ],
+    "duracao_min": 113,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A30",
+        "nome": "Vítor Sampaio Aranha",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A24",
+        "nome": "Caio Vasconcelos Ilha",
+        "personagem": "Tibério"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "Duda"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-19T11:37:00Z"
+    }
+  },
+  {
+    "id_filme": "F27",
+    "titulo": "O Caderno de Receitas de Dona Lia",
+    "ano": 2021,
+    "generos": [
+      "Drama",
+      "Comédia"
+    ],
+    "duracao_min": 105,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A27",
+        "nome": "Larissa Pontual",
+        "personagem": "Lia"
+      },
+      {
+        "id_ator": "A10",
+        "nome": "Evandro Taperoá",
+        "personagem": "Tibério"
+      },
+      {
+        "id_ator": "A28",
+        "nome": "Ícaro Montenegro Paz",
+        "personagem": "o padeiro"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Coruja de Ouro de melhor ator",
+        "ano": 2022
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-17T13:05:00Z"
+    }
+  },
+  {
+    "id_filme": "F28",
+    "titulo": "Estrela de Lata",
+    "ano": 2022,
+    "generos": [
+      "Ficção científica",
+      "Ação"
+    ],
+    "duracao_min": 124,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A10",
+        "nome": "Evandro Taperoá",
+        "personagem": "Rubens"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a avó"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-18T12:39:00Z"
+    }
+  },
+  {
+    "id_filme": "F29",
+    "titulo": "Paralelo 8",
+    "ano": 2022,
+    "generos": [
+      "Documentário"
+    ],
+    "duracao_min": 82,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A20",
+        "nome": "Fabrício Lustosa",
+        "personagem": "o capitão"
+      },
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "a pescadora"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-06T13:21:00Z"
+    }
+  },
+  {
+    "id_filme": "F30",
+    "titulo": "O Mapa do Avô Tibério",
+    "ano": 2023,
+    "generos": [
+      "Aventura",
+      "Família"
+    ],
+    "duracao_min": 107,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A27",
+        "nome": "Larissa Pontual",
+        "personagem": "a delegada"
+      },
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "a delegada"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a cientista"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-23T18:00:00Z"
+    }
+  },
+  {
+    "id_filme": "F31",
+    "titulo": "Uma Semana em Porto de Galinhas",
+    "ano": 2023,
+    "generos": [
+      "Comédia",
+      "Romance"
+    ],
+    "duracao_min": 96,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "Dona Cida"
+      },
+      {
+        "id_ator": "A14",
+        "nome": "Wanderley Pimentel Sá",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A03",
+        "nome": "Lucinda Paraguaçu",
+        "personagem": "Dona Cida"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-08T13:01:00Z"
+    }
+  },
+  {
+    "id_filme": "F32",
+    "titulo": "Código Jaguatirica",
+    "ano": 2023,
+    "generos": [
+      "Ação"
+    ],
+    "duracao_min": 119,
+    "classificacao": "16 anos",
+    "elenco": [
+      {
+        "id_ator": "A25",
+        "nome": "Bianca Sobreira",
+        "personagem": "Dona Cida"
+      },
+      {
+        "id_ator": "A24",
+        "nome": "Caio Vasconcelos Ilha",
+        "personagem": "o padeiro"
+      },
+      {
+        "id_ator": "A05",
+        "nome": "Marieta Nóbrega Sales",
+        "personagem": "Duda"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-09T11:40:00Z"
+    }
+  },
+  {
+    "id_filme": "F33",
+    "titulo": "Luzes do Marco Zero",
+    "ano": 2024,
+    "generos": [
+      "Drama",
+      "Musical"
+    ],
+    "duracao_min": 111,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "a avó"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A10",
+        "nome": "Evandro Taperoá",
+        "personagem": "Joca"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Mostra Ventos do Agreste, melhor trilha sonora",
+        "ano": 2024
+      },
+      {
+        "premio": "Lente Nova de melhor direção",
+        "ano": 2025
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-25T12:10:00Z"
+    }
+  },
+  {
+    "id_filme": "F34",
+    "titulo": "Rally do Fusca Amarelo",
+    "ano": 2024,
+    "generos": [
+      "Comédia",
+      "Aventura"
+    ],
+    "duracao_min": 94,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "a delegada"
+      },
+      {
+        "id_ator": "A04",
+        "nome": "Heitor Bragança Lins",
+        "personagem": "Joca"
+      },
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "a bibliotecária"
+      },
+      {
+        "id_ator": "A18",
+        "nome": "Raimundo Caxangá",
+        "personagem": "o mecânico"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-25T12:25:00Z"
+    }
+  },
+  {
+    "id_filme": "F35",
+    "titulo": "A Menina que Contava Ondas",
+    "ano": 2024,
+    "generos": [
+      "Drama",
+      "Família"
+    ],
+    "duracao_min": 103,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A09",
+        "nome": "Dalva Moreira Piancó",
+        "personagem": "a cientista"
+      },
+      {
+        "id_ator": "A29",
+        "nome": "Talita Gouveia Brum",
+        "personagem": "a bibliotecária"
+      },
+      {
+        "id_ator": "A03",
+        "nome": "Lucinda Paraguaçu",
+        "personagem": "Nina"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-21T15:32:00Z"
+    }
+  },
+  {
+    "id_filme": "F36",
+    "titulo": "Horizonte de Concreto",
+    "ano": 2025,
+    "generos": [
+      "Drama"
+    ],
+    "duracao_min": 116,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "a cientista"
+      },
+      {
+        "id_ator": "A11",
+        "nome": "Rosalba Quintanilha",
+        "personagem": "Lia"
+      },
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "a delegada"
+      }
+    ],
+    "premios": [
+      {
+        "premio": "Coruja de Ouro de melhor filme",
+        "ano": 2026
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-18T19:15:00Z"
+    }
+  },
+  {
+    "id_filme": "F37",
+    "titulo": "O Peso do Vento",
+    "ano": 2025,
+    "generos": [
+      "Suspense",
+      "Drama"
+    ],
+    "duracao_min": 109,
+    "classificacao": "16 anos",
+    "elenco": [
+      {
+        "id_ator": "A20",
+        "nome": "Fabrício Lustosa",
+        "personagem": "Rubens"
+      },
+      {
+        "id_ator": "A06",
+        "nome": "Otaviano Queiroga",
+        "personagem": "Bento"
+      },
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "a bibliotecária"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-01T17:52:00Z"
+    }
+  },
+  {
+    "id_filme": "F38",
+    "titulo": "Turma do Terceiro Ano",
+    "ano": 2025,
+    "generos": [
+      "Comédia"
+    ],
+    "duracao_min": 91,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "Lia"
+      },
+      {
+        "id_ator": "A23",
+        "nome": "Yasmin Frota Leal",
+        "personagem": "a jornalista"
+      },
+      {
+        "id_ator": "A28",
+        "nome": "Ícaro Montenegro Paz",
+        "personagem": "Seu Zé"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-06T18:29:00Z"
+    }
+  },
+  {
+    "id_filme": "F39",
+    "titulo": "Eclipse sobre Gravatá",
+    "ano": 2026,
+    "generos": [
+      "Ficção científica",
+      "Suspense"
+    ],
+    "duracao_min": 122,
+    "classificacao": "14 anos",
+    "elenco": [
+      {
+        "id_ator": "A06",
+        "nome": "Otaviano Queiroga",
+        "personagem": "o piloto"
+      },
+      {
+        "id_ator": "A01",
+        "nome": "Iracema Valadares",
+        "personagem": "a jornalista"
+      },
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "Nina"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2026-12-30T14:52:00Z"
+    }
+  },
+  {
+    "id_filme": "F40",
+    "titulo": "O Mistério do Elevador 4",
+    "ano": 2026,
+    "generos": [
+      "Suspense",
+      "Comédia"
+    ],
+    "duracao_min": 97,
+    "classificacao": "12 anos",
+    "elenco": [
+      {
+        "id_ator": "A11",
+        "nome": "Rosalba Quintanilha",
+        "personagem": "a médica"
+      },
+      {
+        "id_ator": "A07",
+        "nome": "Zuleide Amarante",
+        "personagem": "a pescadora"
+      },
+      {
+        "id_ator": "A24",
+        "nome": "Caio Vasconcelos Ilha",
+        "personagem": "o maquinista"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-25T13:40:00Z"
+    }
+  },
+  {
+    "id_filme": "F41",
+    "titulo": "Serenata na Ponte Velha",
+    "ano": 2026,
+    "generos": [
+      "Romance",
+      "Musical"
+    ],
+    "duracao_min": 102,
+    "classificacao": "Livre",
+    "elenco": [
+      {
+        "id_ator": "A10",
+        "nome": "Evandro Taperoá",
+        "personagem": "o violonista"
+      },
+      {
+        "id_ator": "A19",
+        "nome": "Priscila Andrade Moura",
+        "personagem": "a vizinha"
+      },
+      {
+        "id_ator": "A21",
+        "nome": "Jamile Correia Duarte",
+        "personagem": "Lia"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-25T14:05:00Z"
+    }
+  },
+  {
+    "id_filme": "F42",
+    "titulo": "O Farol e a Padaria",
+    "ano": 2027,
+    "generos": [
+      "Comédia"
+    ],
+    "duracao_min": 91,
+    "elenco": [
+      {
+        "id_ator": "A13",
+        "nome": "Celeste Arcoverde",
+        "personagem": "a padeira"
+      },
+      {
+        "id_ator": "A04",
+        "nome": "Heitor Bragança Lins",
+        "personagem": "o faroleiro"
+      },
+      {
+        "id_ator": "A22",
+        "nome": "Davi Albuquerque Pena",
+        "personagem": "Seu Zé"
+      }
+    ],
+    "atualizado_em": {
+      "$date": "2027-01-25T14:30:00Z"
+    }
+  }
+]

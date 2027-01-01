@@ -1,0 +1,13 @@
+[project]
+name = "aula-07"
+version = "1.0.0"
+description = "Aula 7: do MongoDB para o Postgres, só com o que mudou"
+requires-python = "==3.13.*"
+dependencies = [
+    "ipykernel==7.4.0",
+    "pandas==3.1.2",
+    "psycopg2-binary==2.9.13",
+    "pymongo==4.20.3",
+    "python-dotenv==1.2.5",
+    "sqlalchemy==2.1.10",
+]

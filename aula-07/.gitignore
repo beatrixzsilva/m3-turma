@@ -1,0 +1,11 @@
+# Segredos: nunca vão para o GitHub
+.env
+
+# Ambiente do Python (o "uv sync" recria)
+.venv/
+__pycache__/
+
+# Criados quando o pipeline roda
+logs/
+bruto/
+.ipynb_checkpoints/
