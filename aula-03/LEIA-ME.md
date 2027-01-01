@@ -43,7 +43,7 @@ Deu certo se a última linha for **Tudo pronto para a Aula 3**. Se não for, a m
 
 **8. O terminal não reconhece o `uv`?** Feche o VS Code, abra de novo e repita o passo 4.
 
-**9. Deu erro?** Mande um print da tela no fórum do Moodle ou no plantão. **Nunca cole nem fotografe o que está dentro do `.env`.**
+**9. Deu erro?** Mande um print da tela no fórum do Moodle. **Nunca cole nem fotografe o que está dentro do `.env`.**
 
 ## Se aparecer uma mensagem em inglês
 
