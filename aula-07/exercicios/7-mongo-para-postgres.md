@@ -1,6 +1,6 @@
 # Exercícios · Aula 7 · Do MongoDB para o Postgres
 
-Nada é entregue. Os básicos são feitos junto na aula; os outros são para casa.
+Nada é entregue e nada vale nota: os exercícios servem para fixar. Os básicos são feitos junto na aula; os outros são para casa.
 
 ## Básico 1 (feito junto na aula) · Só o que mudou
 No `consultas_mongo.ipynb`, complete a primeira **LACUNA**: o filtro que traz só os filmes com `atualizado_em` depois de 15/01/2027.
@@ -17,10 +17,11 @@ Alguns filmes têm a lista `premios`. Cada prêmio tem dois campos: `premio` e `
 
 **1.** No fim do `consultas_mongo.ipynb`, crie uma célula nova. Monte uma tabela com uma linha por prêmio e três colunas: `id_filme`, `premio` e `ano`.
 **2.** Conte as linhas e quantos filmes diferentes aparecem.
-**3.** Responda em uma frase: o que aconteceria se o código usasse `filme["premios"]` direto?
+**3.** Na aula, os dois lados batiam: 40 filmes e 40 filmes. Aqui são 8 filmes de 40. Isso é erro? E o que você contaria no MongoDB para provar que nenhum prêmio ficou para trás? Responda em até três frases.
 
 - Pista 1: é o mesmo desenho do elenco, com um laço dentro do outro.
 - Pista 2: a maioria dos filmes não tem o campo. O `.get` aceita um segundo valor, para usar quando o campo não existe: `filme.get("premios", [])` devolve uma lista vazia.
+- Pista 3: para a pergunta 3, pense no que o pipeline compara na etapa de reconciliar, além do número de filmes.
 
 **Deu certo se** a tabela tem 10 linhas, de 8 filmes, e nenhum erro apareceu.
 
